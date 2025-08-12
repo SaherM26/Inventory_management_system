@@ -1,0 +1,103 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    align-content: center;
+}
+
+
+/* Navbar styling */
+.navbar {
+    background-color: #f1c40f;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+
+h1 {
+    font-size: 24px;
+    color: chocolate;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+additem.input[type="text"] {
+    width: 10%;
+    padding: 3px;
+    border: 1px solid;
+    border-radius: 3px;
+    background-color: whitesmoke;
+
+}
+
+
+.bg,
+button {
+    background-color: #ffc40c;
+    color: black;
+    padding: 10px 20px;
+    border-style: round;
+    border-color: gray;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+button:hover {
+    background-color: #f0e68c;
+}
+
+
+#inventory-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#inventory-table th,
+#inventory-table td {
+    border: 1px solid #000000;
+    padding: 10px;
+    text-align: left;
+
+}
+
+#inventory-table th {
+    background-color: rgb(250, 232, 72);
+}
+
+.tablestyle {
+    height: 400px;
+    width: 100%;
+    overflow: auto;
+    scrollbar-base-color: f0e68c;
+    font-family: sans-serif;
+}
+
+.summary-card {
+    border: 1px solid black;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin: 5px 5px;
+    text-align: center;
+    background-color: #f0e68c;
+    float: left;
+    width: 19%;
+    padding: 10px;
+}
